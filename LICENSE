@@ -1,0 +1,45 @@
+MIT License (Educational Use Only)
+
+Copyright (c) 2025 LinkedIn Automation Project
+
+EDUCATIONAL PURPOSE DISCLAIMER:
+This software is provided for educational and technical demonstration purposes only.
+Using this software to automate LinkedIn or any other platform may violate their
+Terms of Service and result in account termination or legal action.
+
+The author(s) of this software explicitly disclaim any responsibility for misuse,
+violations of third-party terms of service, or any damages resulting from the use
+of this software.
+
+DO NOT USE THIS SOFTWARE:
+- On production LinkedIn accounts
+- For commercial purposes
+- To violate any platform's Terms of Service
+- For spam, harassment, or unsolicited messages
+- In any way that violates applicable laws
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice, this permission notice, and the educational purpose
+disclaimer shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+THIRD-PARTY ACKNOWLEDGMENTS:
+This project uses the following open-source libraries:
+- Rod (https://github.com/go-rod/rod) - MIT License
+- Logrus (https://github.com/sirupsen/logrus) - MIT License
+- GoDotEnv (https://github.com/joho/godotenv) - MIT License
+- go-sqlite3 (https://github.com/mattn/go-sqlite3) - MIT License
+- YAML (https://github.com/go-yaml/yaml) - Apache License 2.0
